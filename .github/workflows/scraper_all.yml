@@ -1,8 +1,8 @@
 name: scraper-all
 
 on:
-  schedule:
-    - cron: '0 16 * * *'  # Runs at 1:00 AM JST (16:00 UTC) accounting for queue delay
+  # schedule:
+  #   - cron: '0 16 * * *'  # Runs at 1:00 AM JST (16:00 UTC) accounting for queue delay
   workflow_dispatch:
 
 jobs:

@@ -1,8 +1,8 @@
 name: scraper
 
 on:
-  schedule:
-    - cron: '30 * * * *'
+  # schedule:
+  #   - cron: '30 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -72,11 +72,11 @@ jobs:
             echo "No changes to commit."
           fi
 
-    - name: Wait and Trigger Self
-      env:
-        GH_TOKEN: ${{ secrets.PAT }}
-      run: |
-        echo "Waiting 180 seconds..."
-        sleep 180
-        echo "Triggering new workflow run..."
-        gh workflow run scraper.yml --repo SakamichiSeries/blog-archive-scraper-public
+    # - name: Wait and Trigger Self
+    #   env:
+    #     GH_TOKEN: ${{ secrets.PAT }}
+    #   run: |
+    #     echo "Waiting 180 seconds..."
+    #     sleep 180
+    #     echo "Triggering new workflow run..."
+    #     gh workflow run scraper.yml --repo SakamichiSeries/blog-archive-scraper-public
